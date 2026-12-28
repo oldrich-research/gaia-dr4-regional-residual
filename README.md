@@ -1,6 +1,6 @@
 # Do two kinds of giant stars agree on distances in the new Gaia data?
 
-Not towards the outer edge of the Milky Way. There the two differ by about 3 per cent of the distance, and we cannot say which side is wrong.
+The agreement is not the same in every direction. After the published correction, the distances of giants with a companion fit their orbits less well in one part of the sky, towards the outer edge of the Milky Way, than those of similar giants elsewhere. For red clump stars we detect no such change. We do not know why.
 
 **A regional residual in Gaia DR4 parallaxes of red giants with astrometric and spectroscopic orbits**
 Oldřich Dvořák, 2026-12-28. Preprint, not peer-reviewed. DOI [10.5281/zenodo.25708502](https://doi.org/10.5281/zenodo.25708502)
@@ -11,37 +11,39 @@ The same in plain words, with the numbers and their limits: [English](https://re
 
 The Gaia satellite finds how far a star is from a tiny yearly shift of its position on the sky. Its data of December 2026 come with a published correction, called tentative by its authors, for small errors of this shift. Does the correction work in every direction?
 
-On average over the sky, well. We tested it with 26,688 giant stars that have a companion; their orbits give the distance in a second way. The average residual went from −51.7 to +2.9 millionths of an arcsecond. But in the direction away from the centre of the Galaxy these giants leave a remainder, and another kind of giant, the red clump stars, does not. The two disagree there by about 3 per cent of the distance.
+On average over the sky, well. We tested it with 26,688 giant stars whose companion should give only little light; the size of the orbit on the sky and the speed of the giant give the distance in a second way, also from Gaia’s data. The average residual, roughly the shift Gaia measured minus the shift expected from the orbits, went from −51.7 to +2.9 millionths of an arcsecond. But in one part of the sky, towards the outer edge of the Galaxy, the residual after the correction is higher than for similar giants elsewhere, by 13.3 ± 1.8 millionths. For another kind of giant, the red clump stars (a type of star, not a star cluster), whose distance comes from their brightness, we detect no such excess. The binaries most similar to them do show it, and the two results differ by 17 ± 4 millionths of an arcsecond. At the typical distance of the clump stars that is equivalent to about 3 per cent of the distance.
 
-Distances of stars are the base for much of what we know about the Galaxy. The correction, the orbits or the brightness of the clump stars may be at fault. We cannot tell which, so the paper recommends no further correction and names the tests that could decide.
+Distances of stars are the base for much of what we know about the Galaxy. The correction, the orbits, the choice of the stars or the distances of the clump stars may be at fault, or the shift that Gaia measures may err differently for the two kinds of stars; several causes may also act at once. We cannot tell which, so the paper recommends no further correction and names the tests that could help to decide.
 
 ## The numbers
 
-All values are robust mean residuals in microarcseconds (µas). For the binaries the residual is Gaia’s parallax times the logarithm of its ratio to the parallax from the orbits, for small differences simply the first minus the second; for the clump stars it is Gaia’s parallax minus the inverse of the other distance. In the marked region (longitudes 150° to 210°, within 15° of the galactic plane) each group is compared with matched stars elsewhere.
+The first line gives robust mean residuals (outliers count less) over the whole sky, in microarcseconds (µas). For the binaries the residual is Gaia’s parallax times the natural logarithm of its ratio to the parallax from the orbits, for small differences nearly the first minus the second; for the clump stars it is Gaia’s parallax minus the inverse of the other distance. All other lines compare groups. The second sets a wide strip of longitudes against the rest of the sky. The next three give, for the marked region (longitudes 150° to 210°, within 15° of the galactic plane), the mean residual of a group minus that of its twins: its own matched stars outside the strip. Zero there does not mean that the stars have no residual: for the clump stars it is −14.4 in the region and −15.0 for the twins.
 
 | | |
 |---|---|
-| Whole sky, 26,688 giants, before · after the correction | −51.7 ± 0.3 · +2.9 ± 0.3 µas |
-| Prediction for a second class (4 to 10 µas), found with 23,592 stars | 7.6 ± 0.8 µas |
-| Giants with two orbits in the region, after · before the correction | +13.3 ± 1.8 · +2.1 ± 1.8 µas |
-| Red clump stars in the region, after the correction | +0.6 ± 2.9 µas |
-| The binaries most similar to them | +17.4 ± 3.0 µas |
-| Gap between these two | 17 ± 4 µas, about 3 % of the distance |
+| Mean residual over the whole sky, 26,688 giants in binaries, before · after the correction | −51.7 ± 0.3 · +2.9 ± 0.3 µas |
+| Prediction for a second class, corrected parallax: residual at longitudes 120° to 240° higher than at all others by 4 to 10 µas; 23,592 giants gave | 7.6 ± 0.8 µas |
+| Region minus twins, 1,157 giants in binaries, before · after the correction | +2.1 ± 1.8 · +13.3 ± 1.8 µas |
+| Region minus twins, 1,379 red clump stars, after the correction | +0.6 ± 2.9 µas |
+| Region minus twins, the 664 binaries most similar to the clump stars, after the correction | +17.4 ± 3.0 µas |
+| Gap between the last two | 17 ± 4 µas, about 3 % of the distance at the median distance of the clump stars |
 
-± is one standard error unless said otherwise.
+± is a fit error in the first two lines and an error from resampled patches of sky in the next three; in the last it combines the errors of the two lines above it as if they were independent.
 
-![Residual of the parallaxes of giants in binaries along the galactic plane. With the corrected parallax the points rise to about 15 microarcseconds between longitudes 210 and 150 degrees; with the listed parallax they stay near zero, while the published correction dips.](figure.png)
+![Giants in binaries along the galactic plane, each group minus its twins elsewhere. With the corrected parallax the points rise to about 15 microarcseconds between longitudes 210 and 150 degrees; with the listed parallax they stay near zero, while the published correction dips.](figure.png)
 
-Giants in binaries: squares show the parallax as listed, dots the corrected one, the line the published correction. Grey: the region described above. Right: the same for red clump stars.
+Giants in binaries, a wider selection than in the table, each group minus its own twins elsewhere: squares show the parallax as listed, dots the corrected one, the line the published correction, which is subtracted. Grey: the longitudes of the region described above. Right: the same for red clump stars.
 
 ## What this does not show
 
-- The source of the difference is not found, and the choice of the matched stars matters. The paper advises nobody to change the published correction. Wentao Li (Skydex, 25 December 2026) tested the correction before us, with the orbits of 8,101 red giants of the same data release. Ours are the contrast of this region with matched binaries, the prediction for a second class and the comparison with clump stars.
-- The region was chosen on the map after the pattern had been seen. Only the prediction for the second class of stars was written down before.
-- A gap of 13 ± 4 µas between the two kinds of stars is already there before the correction.
-- The binaries are not independent of Gaia’s own parallax, so the +2.9 µas left over the whole sky is not a measured error of the correction. A third way, the oscillations of 314 giants, stays inconclusive.
+- The source of the difference is not found, and the choice of the matched stars matters. The paper advises nobody to change the published correction. Wentao Li (Skydex, 25 December 2026) tested the correction before us, with the orbits of 8,101 red giants of the same data release. Maps by Deng et al. (arXiv:2612.30241) already show positive residuals around the galactic anticentre relative to Cepheid distances, and a mixed picture for red clump stars. We compared this region with matched binaries elsewhere, tested a prediction for a second class and set the result beside that of the clump stars.
+- After noticing the pattern in one class of giants we wrote down the prediction for a wide strip of the sky, and only then looked at the longitudes of the second class, which shares no star with the first. The smaller region was chosen on the map later; its numbers describe the pattern and do not confirm it.
+- The two contrasts already differ by 13 ± 4 µas before the correction: +5.7 for the binaries most similar to the clump stars, −7.7 for the clump stars, each group against its own twins.
+- The binaries are not independent of Gaia’s own parallax, and a little light of the companions can shift their mean, so the +2.9 µas left over the whole sky is not a measured error of the correction. A third way, the oscillations of 314 giants, stays inconclusive.
 
 ## Recompute the numbers
+
+Start in an empty folder with `supplement.tar.gz` and `latex-source.tar.gz` from the [release](https://github.com/oldrich-research/gaia-dr4-regional-residual/releases/tag/v1) or from Zenodo; this tree lacks `supplement/gaia/giants.npz`.
 
 ```sh
 tar xzf supplement.tar.gz && tar xzf latex-source.tar.gz
@@ -59,7 +61,7 @@ One command rebuilds the main measurements, Table I and both figures from the re
 | `figure.png` | Fig. 1 of the paper |
 | `supplement/` | Queries, reduced tables, both programs, expectations written before the tests; its README says what each file is |
 | `source/` | LaTeX source |
-| `CITATION.cff` | citation for programs |
+| `CITATION.cff` | machine-readable citation of the paper and its data |
 | `LICENSE`, `LICENSE-GAIA.txt` | licences, see below |
 
 The archived version is the Zenodo record; the files of the [release](https://github.com/oldrich-research/gaia-dr4-regional-residual/releases/tag/v1) are the same byte for byte.
@@ -81,8 +83,8 @@ Too large for this tree, so only in the release: `gaia/giants.npz` (11 MB). To r
 
 ## Licence
 
-Paper, programs and results: [CC BY 4.0](LICENSE). Inside the supplement another licence holds for `supplement/gaia/`: contains data of ESA's mission Gaia, processed by the DPAC, distributed under [CC BY-NC 3.0 IGO](https://creativecommons.org/licenses/by-nc/3.0/igo/); credit: ESA, Gaia DPAC. Not for commercial use without ESA's permission. See [LICENSE-GAIA.txt](LICENSE-GAIA.txt).
+Paper, programs and results: [CC BY 4.0](LICENSE). Inside the supplement another licence holds for `supplement/gaia/`: contains data of ESA's mission Gaia, processed by the DPAC, distributed under [CC BY-NC 3.0 IGO](https://creativecommons.org/licenses/by-nc/3.0/igo/); credit: ESA, Gaia DPAC. Not for commercial use without ESA's permission. See [LICENSE-GAIA.txt](LICENSE-GAIA.txt). Data of other owners stay under their own terms (README of the supplement).
 
 ## Use of AI, contact
 
-Large language models were used in the computations and in drafting the text; the author directed the work and takes full responsibility for its content (statement in the paper). Corrections and questions: research@oldrich.me
+Large language models were used in finding, computing and checking the results and in drafting the text; the author directed the work and takes full responsibility for it (statement in the paper). Corrections and questions: research@oldrich.me

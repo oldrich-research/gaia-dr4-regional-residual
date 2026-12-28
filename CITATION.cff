@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the paper below."
+message: "If you use this work, please cite the paper below. Paper, programs and results: CC BY 4.0. Rows of Gaia: CC BY-NC 3.0 IGO, credit ESA, Gaia DPAC; see LICENSE-GAIA.txt."
 title: "A regional residual in Gaia DR4 parallaxes of red giants with astrometric and spectroscopic orbits"
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: "Oldřich"
     affiliation: "Independent researcher"
     orcid: "https://orcid.org/0009-0009-7912-296X"
-abstract: "Do two kinds of giant stars agree on distances in the new Gaia data? Not towards the outer edge of the Milky Way. There the two differ by about 3 per cent of the distance, and we cannot say which side is wrong."
+abstract: "Do two kinds of giant stars agree on distances in the new Gaia data? The agreement is not the same in every direction. After the published correction, the distances of giants with a companion fit their orbits less well in one part of the sky, towards the outer edge of the Milky Way, than those of similar giants elsewhere. For red clump stars we detect no such change. We do not know why."
 keywords:
   - "parallaxes"
   - "Gaia DR4"
@@ -20,7 +20,6 @@ keywords:
 version: "1"
 date-released: "2026-12-28"
 doi: "10.5281/zenodo.25708502"
-license: "CC-BY-4.0"
 url: "https://doi.org/10.5281/zenodo.25708502"
 repository-code: "https://github.com/oldrich-research/gaia-dr4-regional-residual"
 preferred-citation:

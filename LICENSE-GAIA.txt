@@ -1,3 +1,8 @@
+This notice concerns only the folder supplement/gaia/, also inside the release archive supplement.tar.gz.
+The paper, the programs and the results are under CC BY 4.0, see LICENSE.
+
+The text below is that of supplement/gaia/LICENSE-GAIA.txt and speaks from there:
+
 Contains data of ESA's mission Gaia, processed by the DPAC, distributed under CC BY-NC 3.0 IGO; credit: ESA, Gaia DPAC. Not for commercial use without ESA's permission.
 
 This holds for every file of this folder. Licence text: https://creativecommons.org/licenses/by-nc/3.0/igo/
