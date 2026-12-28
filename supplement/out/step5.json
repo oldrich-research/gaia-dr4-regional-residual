@@ -1,0 +1,159 @@
+{
+ "region |b|<10 spectrum probability <0.01": [
+  37.5,
+  6.5,
+  1376
+ ],
+ "region |b|<10 spectrum probability 0.01-0.5": [
+  6.5,
+  5.9,
+  1788
+ ],
+ "region |b|<10 spectrum probability >0.5": [
+  11.9,
+  4.1,
+  1865
+ ],
+ "region |b|<10 spectrum probability >0.99": [
+  13.4,
+  5.5,
+  539
+ ],
+ "region |b|<10 both probabilities >0.5": [
+  11.2,
+  4.1,
+  1861
+ ],
+ "region |b| 10-20 spectrum probability <0.01": [
+  13.5,
+  5.9,
+  1790
+ ],
+ "region |b| 10-20 spectrum probability 0.01-0.5": [
+  5.9,
+  3.8,
+  4116
+ ],
+ "region |b| 10-20 spectrum probability >0.5": [
+  3.6,
+  1.8,
+  9757
+ ],
+ "region |b| 10-20 spectrum probability >0.99": [
+  2.7,
+  2.5,
+  3259
+ ],
+ "region |b| 10-20 both probabilities >0.5": [
+  3.4,
+  1.8,
+  9749
+ ],
+ "rest |b|<10 spectrum probability <0.01": [
+  -3.1,
+  3.1,
+  2151
+ ],
+ "rest |b|<10 spectrum probability 0.01-0.5": [
+  0.8,
+  2.5,
+  5164
+ ],
+ "rest |b|<10 spectrum probability >0.5": [
+  2.1,
+  1.5,
+  7434
+ ],
+ "rest |b|<10 spectrum probability >0.99": [
+  2.3,
+  2.2,
+  1791
+ ],
+ "rest |b|<10 both probabilities >0.5": [
+  2.1,
+  1.6,
+  7422
+ ],
+ "no spectrum class": 0,
+ "mixture, spectrum classes, region |b|<10": {
+  "shift": [
+   12.8,
+   3.4
+  ],
+  "star_share_pct": [
+   7.2,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "n": [
+   1376,
+   1789,
+   1326,
+   539
+  ],
+  "stars": 100
+ },
+ "mixture, spectrum classes, region |b| 10-20": {
+  "shift": [
+   2.9,
+   1.8
+  ],
+  "star_share_pct": [
+   2.1,
+   1.0,
+   0.0,
+   0.8
+  ],
+  "n": [
+   1790,
+   4116,
+   6498,
+   3260
+  ],
+  "stars": 107
+ },
+ "mixture, spectrum classes, rest |b|<10": {
+  "shift": [
+   0.8,
+   1.3
+  ],
+  "star_share_pct": [
+   0.0,
+   0.0,
+   0.0,
+   0.2
+  ],
+  "n": [
+   2153,
+   5164,
+   5644,
+   1791
+  ],
+  "stars": 8
+ },
+ "spectrum classes, region |b|<10, stars at 0.5 times the parallax": {
+  "shift": 8.5,
+  "stars": 392,
+  "nll": 35351.6
+ },
+ "spectrum classes, region |b|<10, stars at 0.75 times the parallax": {
+  "shift": 12.2,
+  "stars": 168,
+  "nll": 35352.3
+ },
+ "spectrum classes, region |b|<10, stars at 1.0 times the parallax": {
+  "shift": 13.1,
+  "stars": 100,
+  "nll": 35352.8
+ },
+ "spectrum classes, region |b|<10, stars at 1.5 times the parallax": {
+  "shift": 14.3,
+  "stars": 43,
+  "nll": 35354.1
+ },
+ "stars above 0.5, spectrum alone, region |b|<10: best share and 95 per cent limit, pct": [
+  1.0,
+  3.75
+ ]
+}

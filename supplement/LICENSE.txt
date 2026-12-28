@@ -1,0 +1,5 @@
+Two licences hold in this archive.
+
+1. Everything outside the folder gaia/ (text, programs, results, figures): Oldřich Dvořák, 2026, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+2. The folder gaia/: Contains data of ESA's mission Gaia, processed by the DPAC, distributed under CC BY-NC 3.0 IGO; credit: ESA, Gaia DPAC. Not for commercial use without ESA's permission. See gaia/LICENSE-GAIA.txt.

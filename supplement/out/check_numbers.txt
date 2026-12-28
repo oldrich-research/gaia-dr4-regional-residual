@@ -1,0 +1,72 @@
+ok  all sky: from $-51.7\pm0.3$ to $+2.9\pm0.3\uas$
+ok  all sky again: so the $+2.9\uas$ of the abstract
+ok  strict class: below 0.03 solar masses ($26\,688$ stars)
+ok  strict class, abstract: For $26\,688$ of them
+ok  wide class: has $51\,509$ stars
+ok  first class: pattern in $25\,734$ giants
+ok  prediction, abstract: $23\,592$ stars gave $7.6\pm0.8$.
+ok  prediction, text: The $23\,592$ stars gave $7.6\pm0.8\uas$.
+ok  strip without the box: strip still shows $6.1\pm0.9$
+ok  box, abstract: elsewhere is $+13.3\pm1.8\uas$ after the published correction and $+2.1\pm1.8$ before it
+ok  box, text: contrasts of the box: $13.3\pm1.8\uas$ for the strict class (1157 stars with close twins), $13.9\pm1.3$ for the wide class
+ok  listed, text: differ by only $2.1\pm1.8\uas$
+ok  published correction: differs between them by $-11.1$
+ok  T strict: strict class & 1157 & $2.1\pm1.8$ & $\mathbf{13.3\pm1.8}$
+ok  T wide: wide class & 2227 & $2.4\pm1.2$ & $13.9\pm1.3$
+ok  T second class: second class of Sec.~\ref{sec:order} & 1022 & $3.1\pm1.7$ & $14.7\pm2.0$
+ok  T similar: most similar to the clump stars & 664 & $5.7\pm3.0$ & $17.4\pm3.0$
+ok  T clump: red clump, $G$ 8--13 & 1379 & $-7.7\pm3.2$ & $\mathbf{0.6\pm2.9}$
+ok  T clump, little dust: little dust, $A_K<0.15$ & 980 & $-4.9\pm2.7$ & $3.3\pm2.4$
+ok  T field 13: giants of K2 field 13 & 314 & $-3.6\pm2.0$ & $3.0\pm1.5$
+ok  T strict, far: strict class, $\varpi<0.6$ mas & 338 & $12.4\pm2.4$
+ok  T strict, middle: 0.6--1.0 mas & 443 & $18.4\pm2.9$
+ok  T strict, near: $1\le\varpi<9$ mas & 376 & $0.6\pm5.3$
+ok  T wide, far: wide class, $\varpi<0.6$ mas & 731 & $11.9\pm1.6$
+ok  T wide, middle: 0.6--1.0 mas & 833 & $16.8\pm2.4$
+ok  T wide, near: $1\le\varpi<9$ mas & 661 & $12.0\pm3.5$
+ok  T bright: \quad $G$ 8--13 & 2104 & $13.8\pm1.5$
+ok  T periods: no period near 1 or 1/2 year & 2147 & $13.8\pm1.4$
+ok  T second velocities: \quad second velocities & 454 & $10.9\pm4.0$
+ok  T function: red clump, function subtracted & 1379 & $-13.2\pm3.1$
+ok  second program: gives $12.4\pm2.0$ for the strict class
+ok  median parallax: in the box is 0.79~mas, so $13\uas$ is $1.7\,\%$
+ok  error in K and a: would do the same: 0.1~km/s in $K$ or $6\uas$ in $a$
+ok  scale slope: by 17~$\mu$as per mas
+ok  brighter, fainter: of the 1163 strict-class giants in the box 43 are brighter, 16 fainter
+ok  slopes: $-5.5\pm3.8$ (strict) and $+1.9\pm2.4$ (wide)
+ok  near, both: nothing ($0.6\pm5.3$) and the wide class does ($12.0\pm3.5$)
+ok  second velocities: 454 of 850 giants of the box remain and give $10.9\pm4.0\uas$
+ok  error model: a scatter over the sky of about $1.4\uas$
+ok  single-star solution: gives all $2235$ wide-class giants of the box the same mean parallax within $-0.5\pm1.2\uas$ (star by star they differ by $41\uas$ in the median)
+ok  clump, abstract: after the correction are $+0.6\pm2.9\uas$ for red clump stars
+ok  similar, abstract: and $+17.4\pm3.0$ for the binaries most similar
+ok  clump, text: relative to these twins: $0.6\pm2.9\uas$ (1379 stars)
+ok  clump, both means: not zero, $-14.4$ in the box and $-15.0$ for the twins
+ok  clump, listed: the contrast is $-7.7\pm3.2$, close to that of the correction itself ($-8.3$)
+ok  similar, text: These $664$ binaries, each counted once and compared with its own twins, have a contrast of $17.4\pm3.0$
+ok  two contrasts: differ by $17\pm4\uas$ after the correction and by $13\pm4$ before it
+ok  two contrasts, abstract: These two contrasts differ by $17\pm4\uas$, equivalent to about $3\,\%$
+ok  equivalent: 0.62~mas, $17\uas$ are equivalent to $3\,\%$ in distance or 0.06~mag
+ok  clump, one fit: the term for the box is $-16.1\pm1.3\uas$ if only the distance scale is free, $+3.9\pm1.2$ with
+ok  after the function: the contrast of the 664 to $2.2\pm3.0\uas$
+ok  function on the clump: creates one of $-13.2\pm3.1$
+ok  two cells: Together they give $14.7\pm6.2\uas$, the rest of the box $-1.5\pm2.7$ (binaries of $G=8$ to 13, not the 664: $14.6\pm2.3$ and $13.3\pm1.7$)
+ok  targets of the two parts: nearly the same residual, $-16.1$ and $-13.9\uas$, but
+ok  twins of the two parts: differ by $18\uas$, $-30.7$ against $-12.4$
+ok  oscillations: The 314 giants~\cite{SS24} have a contrast of $3.0\pm1.5\uas$; ten fields outside the strip scatter by 3.7
+ok  number of fields: ten
+ok  without dust: for dust it would be 15.7.
+ok  function there: predicts 14.5 for these stars
+ok  against the point and the range: against the point 14.5 (2.9 standard deviations), not against the whole range (2.0 from 11)
+ok  footprint: ($l=173^\circ$ to $188^\circ$, $b=-15^\circ$ to $-10^\circ$, two tiles)
+ok  number of tiles: two
+ok  binaries of the rectangle: have a contrast of only $4.2\pm3.2$
+ok  pairs: by $5.3\pm2.5\uas$: $8.2\pm2.8$ for companions of $G=13$ to 16, $-5.7\pm9.0$ for $G=16$ to 17
+ok  separations: only 1.5 to 4 arcseconds apart
+ok  doubtful objects: of $37.5\pm6.5\uas$, against $-3.1\pm3.1$ in the rest
+ok  sample above 0.5: shows $11.9\pm4.1$ within $10^\circ$ of the plane and $3.6\pm1.8$ at
+ok  hidden stars: Our fits find 40 to 400 hidden stars among 5030 objects
+ok  companion limit: a companion of 0.4 solar masses beside a giant of 1.2, and of 0.58 beside a giant of 2
+ok  companion limit holds: 0.4 beside 1.2 and 0.58 beside 2 below 0.03, 0.59 beside 2 above
+ok  clump stars with near binaries: For $1373$ of these $1379$ stars
+ok  box moved: give much the same, 13.4 and $13.7\uas$

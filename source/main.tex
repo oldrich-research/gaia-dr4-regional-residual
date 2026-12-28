@@ -1,0 +1,134 @@
+\documentclass[aps,preprint,onecolumn,tightenlines,notitlepage,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{mathptmx}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\makeatletter\@booleanfalse\longbibliography@sw\makeatother
+\renewcommand{\bibfont}{\fontsize{8.4}{9.3}\selectfont}
+\newcommand{\tabfont}{\fontsize{10}{12}\selectfont}
+\setlength{\bibsep}{0pt}
+\renewcommand{\bibsection}{\par\vspace{3pt}\centerline{\rule{245pt}{0.4pt}}\nobreak\vspace{2pt}}
+\addtolength{\textheight}{54pt}\addtolength{\topmargin}{-32pt}
+\renewcommand{\texttt}[1]{{\fontencoding{OT1}\fontfamily{cmtt}\selectfont\def\_{\char95 }#1}}
+\renewcommand{\UrlFont}{\fontencoding{OT1}\fontfamily{cmtt}\selectfont}
+\newcommand{\uas}{\,\mu\mathrm{as}}
+\newcommand{\Kv}{K_{\rm v}}
+\newcommand{\Kl}{K_{\rm l}}
+\hypersetup{pdftitle={A regional residual in Gaia DR4 parallaxes of red giants with astrometric and spectroscopic orbits}, pdfauthor={Old\v{r}ich Dvo\v{r}\'ak}, pdfkeywords={parallaxes, astrometry, Gaia DR4, spectroscopic binaries, red giants, red clump, distance scale}}
+\begin{document}
+\setlength{\textfloatsep}{11pt plus 2pt minus 2pt}
+\title{A regional residual in Gaia DR4 parallaxes of red giants\\ with astrometric and spectroscopic orbits}
+\author{Old\v{r}ich Dvo\v{r}\'ak}
+\email{research@oldrich.me}
+\affiliation{Independent researcher}
+\date{27 December 2026}
+\begin{abstract}
+Gaia Data Release 4 (DR4) comes with a tentative correction of its parallaxes that depends on magnitude, colour and position. In a binary whose companion gives little light, the orbit on the sky and the orbit in velocity together give a parallax without an assumption about luminosity. We use red giants with low mass functions as a test. For $26\,688$ of them the correction brings the all-sky robust mean residual, Gaia parallax times the logarithm of its ratio to the orbital parallax, from $-51.7\pm0.3$ to $+2.9\pm0.3\uas$. Towards the galactic anticentre a residual remains. After seeing it in one class of giants we predicted an excess of 4 to $10\uas$ at longitudes $120^\circ$ to $240^\circ$, relative to all other longitudes, for a second class; $23\,592$ stars gave $7.6\pm0.8$. In a box chosen later from the map, longitudes $150^\circ$ to $210^\circ$ within $15^\circ$ of the plane, the mean residual relative to matched giants elsewhere is $+13.3\pm1.8\uas$ after the published correction and $+2.1\pm1.8$ before it. The analogous contrasts after the correction are $+0.6\pm2.9\uas$ for red clump stars, whose distances come from their luminosity, and $+17.4\pm3.0$ for the binaries most similar to them. These two contrasts differ by $17\pm4\uas$, equivalent to about $3\,\%$ at the median distance of the clump stars; a difference is already present before the correction. We cannot locate its source, and we recommend no further correction.
+\end{abstract}
+\makeatletter\@booleanfalse\preprintsty@sw\makeatother
+\maketitle
+\makeatletter\@booleantrue\preprintsty@sw
+\def\section{\@startsection{section}{1}{\z@}{0.42cm \@plus1ex \@minus .2ex}{0.22cm}{\normalfont\small\bfseries}}
+\makeatother
+
+\section{What was found, and in which order}
+\label{sec:order}
+The parallax of a star is the small yearly shift of its position; its inverse is the distance. Gaia's parallaxes~\cite{GC16,GC26,H26} are too small by some tens of microarcseconds ($\mu$as). Lindegren et al.~\cite{L26} publish a correction, call it tentative, and state remaining errors of typically $5\uas$, occasionally 10. Others have begun to test it: with 138 binaries whose orbits were measured outside Gaia~\cite{Ding1}, with several kinds of benchmarks~\cite{Ding2}, and with red clump stars, RR Lyrae stars and Cepheids~\cite{Deng26}. The maps of Ref.~\cite{Deng26} (their Fig.~4) already show positive residuals relative to Cepheid distances around the anticentre, and a mixed picture for red clump stars. Li~\cite{Li26} has tested the correction with orbital parallaxes of 8101 red giants of DR4. We measure the regional contrast with matched binaries, test a prediction for a second class of giants, made before their longitudes were examined, and compare the contrast with that of red clump stars.
+
+\textit{The prediction came first.} We noticed the pattern in $25\,734$ giants with low mass functions (different cuts; see the supplement), after about sixty looks at subsets. Before looking at the longitudes of a second class, giants with somewhat higher mass functions and no star in common, we wrote down: excess of 4 to $10\uas$ at longitudes $120^\circ$ to $240^\circ$ relative to the rest, all latitudes, more than three standard deviations. The $23\,592$ stars gave $7.6\pm0.8\uas$. This number comes from robust fits of an additive shift to the logarithms of the parallax ratios, without twins. An earlier test with $1079$ stars had been too weak ($5.8\pm7.9$). So the pattern is no accident of the first class. This does not show its cause: sky, instrument and processing are the same.
+
+\textit{The box came later.} Longitude $150^\circ$ to $210^\circ$ and latitude $|b|<15^\circ$ were chosen on the map. Numbers for this box describe the residual; they do not confirm it. Boxes moved by $5^\circ$ in longitude give much the same, 13.4 and $13.7\uas$. We give no chance probability; the search was not planned.
+
+\section{Two orbits, one parallax}
+\label{sec:method}
+Gaia's images give the size $a$ of the orbit of the light, as an angle; its spectrograph gives the speed amplitude $K$ along the line of sight. If the companion gives no light, both belong to the same star and fix the parallax:
+\begin{equation}
+\varpi_{\rm orb}=\frac{2\pi}{P\,K}\;\frac{a\,\sin i}{\sqrt{1-e^2}}\,,\qquad \Delta=\varpi\,\ln\frac{\varpi}{\varpi_{\rm orb}}\simeq\varpi-\varpi_{\rm orb}\,,
+\label{eq:K}
+\end{equation}
+with period $P$, eccentricity $e$, inclination $i$, and $K$ in au per unit of $P$. We compute the residual $\Delta$ for the listed parallax and for the corrected one. The correction is \texttt{tentative\_parallax\_bias} in the archive; it is subtracted. Positive $\Delta$ means larger than the orbits say, not which side is wrong.
+
+\textit{Stars.} From the combined solutions of DR4 (\texttt{AstroSpectroSB1})~\cite{A26,D26} we take red giants: absolute magnitude below 2, $G_{\rm BP}-G_{\rm RP}>0.95$, $a$ and $K$ above eight times their errors, $\varpi$ above 15 times. The \textit{strict class} has an estimated mass function $m_2^3/(m_1+m_2)^2$ (geometric mean of the values from $K$ and from $a$, inclination included) below 0.03 solar masses ($26\,688$ stars). These are candidates for little companion light, not proven dark companions: in the ideal case the limit allows a companion of 0.4 solar masses beside a giant of 1.2, and of 0.58 beside a giant of 2. The \textit{wide class}, below 0.08, has $51\,509$ stars. Companion light and errors of the simple model can shift the mean $\Delta$ of the whole sky by a few $\mu$as, so the $+2.9\uas$ of the abstract cannot be read as an error of the correction. Differences between regions are safer. Most stars have $G=8$ to 13 (of the 1163 strict-class giants in the box 43 are brighter, 16 fainter).
+
+\textit{Limits of independence.} The orbital parallax needs no luminosity, but the sample is not independent of Gaia's parallax: brightness, classes and weights use it. The same images fit $a$, $i$ and $\varpi$, so their errors are linked. The archive tests compatibility and quality before it accepts a combined solution; some combinations also have explicit cuts that compare astrometric and spectroscopic amplitudes~\cite{Doc}. Rejected systems stay unseen.
+
+\textit{Contrasts.} The main numbers for the box are contrasts: the mean residual of a group minus the mean residual of its own twins. Each binary of the box is compared with its four nearest twins at $l<120^\circ$ or $l\ge240^\circ$; the few without four close twins are left out. The match uses ten properties: corrected parallax, magnitude, colour, period, eccentricity, relative errors of $a$ and $K$, numbers of image and velocity measurements, absolute ecliptic latitude. Means damp outliers (Tukey weights). Errors of these contrasts come from resampling whole tiles of $10^\circ\times5^\circ$ on both sides, with fixed twins. Other errors are named by kind: fit errors for the prediction, the all-sky means and the regressions of Sec.~\ref{sec:clump}, resampled stars for the slopes, and the quadratic sum for the difference of two contrasts, which neglects their covariance.
+
+\section{The residual of the binaries}
+\begin{table}[b]
+\caption{Contrasts in $\mu$as: robust mean residual (Eq.~(\ref{eq:K}) for binaries, Gaia parallax minus the inverse of the other distance for the rest) of stars in the box ($l=150^\circ$--$210^\circ$, $|b|<15^\circ$) minus that of their own twins outside $l=120^\circ$--$240^\circ$. Stars: those with close twins.}
+\label{tab:main}
+\tabfont
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}lrrr@{\hspace{0.5cm}}lrr@{}}
+\toprule
+Sample & stars & listed & corrected & Part or variant & stars & corrected\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Parallax from two orbits}} & strict class, $\varpi<0.6$ mas & 338 & $12.4\pm2.4$\\
+strict class & 1157 & $2.1\pm1.8$ & $\mathbf{13.3\pm1.8}$ & \quad 0.6--1.0 mas & 443 & $18.4\pm2.9$\\
+wide class & 2227 & $2.4\pm1.2$ & $13.9\pm1.3$ & \quad $1\le\varpi<9$ mas & 376 & $0.6\pm5.3$\\
+second class of Sec.~\ref{sec:order} & 1022 & $3.1\pm1.7$ & $14.7\pm2.0$ & wide class, $\varpi<0.6$ mas & 731 & $11.9\pm1.6$\\
+most similar to the clump stars & 664 & $5.7\pm3.0$ & $17.4\pm3.0$ & \quad 0.6--1.0 mas & 833 & $16.8\pm2.4$\\
+\multicolumn{4}{@{}l}{\textit{Parallax from luminosity}} & \quad $1\le\varpi<9$ mas & 661 & $12.0\pm3.5$\\
+red clump, $G$ 8--13 & 1379 & $-7.7\pm3.2$ & $\mathbf{0.6\pm2.9}$ & \quad $G$ 8--13 & 2104 & $13.8\pm1.5$\\
+\quad little dust, $A_K<0.15$ & 980 & $-4.9\pm2.7$ & $3.3\pm2.4$ & \quad no period near 1 or 1/2 year & 2147 & $13.8\pm1.4$\\
+\multicolumn{4}{@{}l}{\textit{Parallax from oscillations, edge of the box}} & \quad second velocities & 454 & $10.9\pm4.0$\\
+giants of K2 field 13 & 314 & $-3.6\pm2.0$ & $3.0\pm1.5$ & red clump, function subtracted & 1379 & $-13.2\pm3.1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+Table~\ref{tab:main} gives the contrasts of the box: $13.3\pm1.8\uas$ for the strict class (1157 stars with close twins), $13.9\pm1.3$ for the wide class. A second program, written independently with another matching and another mean, gives $12.4\pm2.0$ for the strict class. Outside the box the predicted strip still shows $6.1\pm0.9$.
+
+\textit{It enters with the correction.} With the listed parallaxes the residuals of the same stars and the same twins differ by only $2.1\pm1.8\uas$. The published correction differs between them by $-11.1$. Figure~\ref{fig:long}(a) shows this along the plane for the wide class. If the correction and the orbits were both right, the squares would follow the line to first order. They do not follow its dip. An exact match is not expected: the residual of the binaries is logarithmic, and the line is a weighted mean that does not damp outliers.
+
+\begin{figure}[t]
+\includegraphics[width=0.94\linewidth]{figures/fig1.pdf}
+\caption{Contrasts of groups within $15^\circ$ of the plane, each against its own twins outside $l=120^\circ$--$240^\circ$. Squares: residual with the listed parallax. Line: published correction. Dots: residual with the corrected parallax. (a) Binaries, whole wide class. (b) Red clump stars, $G$ 8--13. Grey: longitudes of the box.}
+\label{fig:long}
+\end{figure}
+
+\textit{What could imitate it.} The median parallax in the box is 0.79~mas, so $13\uas$ is $1.7\,\%$. An error of that size in one amplitude, in this part of the sky only, would do the same: 0.1~km/s in $K$ or $6\uas$ in $a$. A pure error of scale would grow with parallax, by 17~$\mu$as per mas. The slopes are $-5.5\pm3.8$ (strict) and $+1.9\pm2.4$ (wide), so a common scale error alone does not fit. But for corrected parallaxes from 1 to below 9~mas the strict class shows nothing ($0.6\pm5.3$) and the wide class does ($12.0\pm3.5$). An error of the angle $a$ or of the speed that is constant in its own unit is not excluded. Leaving out periods within $15\,\%$ of one year or half a year barely changes the contrast of the wide class.
+
+A second analysis of the same spectra~\cite{B26} gives other values of $K$. ESA flags solutions of this second analysis that may be unreliable~\cite{Known}; without them, and with twins chosen anew, 454 of 850 giants of the box remain and give $10.9\pm4.0\uas$. This supports the sign, not more, since the spectra are the same. For the main contrast of the strict class the published error model of the correction gives a scatter over the sky of about $1.4\uas$, with approximate weights; its authors warn of errors up to $10\uas$~\cite{L26}.
+
+\section{Red clump stars show another contrast}
+\label{sec:clump}
+Red clump stars have nearly the same luminosity, so brightness gives their distance. We take the APOGEE catalogue~\cite{Bovy14} in the magnitude range of the binaries ($G=8$ to 13) and match each star of the box with twins elsewhere in distance, magnitude, colour, absolute galactic latitude, metal content, dust and temperature. After the correction we detect no excess relative to these twins: $0.6\pm2.9\uas$ (1379 stars). The residuals themselves are not zero, $-14.4$ in the box and $-15.0$ for the twins; only their difference is compatible with zero. With the listed parallaxes the contrast is $-7.7\pm3.2$, close to that of the correction itself ($-8.3$). For $1373$ of these $1379$ stars the three nearest binaries of the box, in distance, magnitude, colour, latitude and longitude, are close enough to be used. These $664$ binaries, each counted once and compared with its own twins, have a contrast of $17.4\pm3.0$.
+
+\begin{figure}[t]
+\includegraphics[width=0.92\linewidth]{figures/fig2.pdf}
+\caption{Contrasts with the corrected parallax, in $\mu$as, each cell against its own twins outside the dotted lines. (a) Binaries, whole wide class; errors within $20^\circ$ of the plane mostly 1 to 3. (b) Red clump stars; errors mostly 3 to 8. White: insufficient matches or error above 9. Dotted: predicted strip. Frame: box.}
+\label{fig:map}
+\end{figure}
+
+The two contrasts differ by $17\pm4\uas$ after the correction and by $13\pm4$ before it. At the median inverse distance of the clump stars, 0.62~mas, $17\uas$ are equivalent to $3\,\%$ in distance or 0.06~mag. These are contrasts of largely distinct samples, not a star-by-star comparison. A correction that moves both by the same amount leaves the difference as it is. A regional error of this size is possible in the clump distances, since metals, age and dust all change towards the anticentre, and in the orbits. Without twins the clump gives no firm answer: in one fit to the residuals of the stars in the box and outside the strip the term for the box is $-16.1\pm1.3\uas$ if only the distance scale is free, $+3.9\pm1.2$ with terms for metals, dust, temperature and gravity.
+
+\textit{The comparison stars matter.} Figure~\ref{fig:map}(b) shows two high cells of the clump at longitude $150^\circ$ to $180^\circ$ within $10^\circ$ of the plane. Together they give $14.7\pm6.2\uas$, the rest of the box $-1.5\pm2.7$ (binaries of $G=8$ to 13, not the 664: $14.6\pm2.3$ and $13.3\pm1.7$). The seeming agreement in the first part comes mainly from the comparison stars: the clump stars of the two parts have nearly the same residual, $-16.1$ and $-13.9\uas$, but their two sets of twins differ by $18\uas$, $-30.7$ against $-12.4$. We made the division after looking at the map.
+
+\textit{Why we recommend nothing.} A smooth function of longitude and latitude fitted to the binaries reduces the contrast of the 664 to $2.2\pm3.0\uas$. Subtracted from the red clump stars, it creates one of $-13.2\pm3.1$. To repair one contrast and spoil the other is no correction.
+
+\textit{A third distance is inconclusive.} The oscillations of a giant give its radius, and radius, temperature and infrared brightness give the distance. Field 13 of the K2 mission touches the southern edge of the box ($l=173^\circ$ to $188^\circ$, $b=-15^\circ$ to $-10^\circ$, two tiles). We set the scale of these distances by the corrected parallaxes of fields outside the strip, so this is a relative test. The 314 giants~\cite{SS24} have a contrast of $3.0\pm1.5\uas$; ten fields outside the strip scatter by 3.7. Without the correction for dust it would be 15.7. The function fitted to the binaries predicts 14.5 for these stars. The rule we wrote down before the test expected $0\pm3$ if the clump is right and 11 to 15 if the binaries are. With both errors together it favours the clump against the point 14.5 (2.9 standard deviations), not against the whole range (2.0 from 11). In a larger rectangle around it ($l=172^\circ$ to $189^\circ$, $b=-22^\circ$ to $-10^\circ$) the binaries have a contrast of only $4.2\pm3.2$. Limited overlap and dust leave it inconclusive.
+
+\section{Fainter objects do not help yet}
+\textit{Pairs.} In $11\,533$ wide pairs from DR4~\cite{Ds26} we assume that the giant and its fainter companion are at the same distance. The difference giant minus companion is larger in the box than elsewhere by $5.3\pm2.5\uas$: $8.2\pm2.8$ for companions of $G=13$ to 16, $-5.7\pm9.0$ for $G=16$ to 17. A shift shared by both stars cancels in this difference, so the pairs cannot show how much is shared. All of them lie only 1.5 to 4 arcseconds apart, where the neighbour can disturb the measurement.
+
+\textit{Quasars.} Their true parallax is zero, but the DR4 quasar list needs care near $l=180^\circ$. Disc stars there hardly move across the sky, so some pass a list that keeps out moving stars. Objects of the box within $10^\circ$ of the plane whose spectrum Gaia's classifier rates below 0.01 as quasar have a mean corrected parallax of $37.5\pm6.5\uas$, against $-3.1\pm3.1$ in the rest of the plane. Our fits find 40 to 400 hidden stars among 5030 objects, depending on their assumed distances. The sample above 0.5 (\texttt{classprob\_dsc\_specmod\_quasar}) shows $11.9\pm4.1$ within $10^\circ$ of the plane and $3.6\pm1.8$ at $10^\circ$ to $20^\circ$. It may still contain stars, so we do not use it as a judge.
+
+\section{What is open}
+\textit{Hypotheses, none proved here.} In (A) and (B) we suppose that both comparisons sample the same contrast of Gaia's parallax error. (A) The orbits are right. Then the correction dips too far near the anticentre for bright stars, and the clump distances of the box are too small, relative to those of their twins, by about $3\,\%$. The correction takes its dependence on position mainly from faint quasars; pairs and clusters carry it to bright stars. Its authors saw no need for finer detail in this link~\cite{L26}. (B) The clump is right relative to its twins. Then the correction leaves no contrast on average, and the orbits of the box are off by 2 to $3\,\%$ relative to theirs: $a$ too small or $K$ too large, for example through the scanning pattern or the selection of solutions. (C) The parallax error differs between the two kinds of stars. Gaia's solution for single stars, which ignores the orbit, gives all $2235$ wide-class giants of the box the same mean parallax within $-0.5\pm1.2\uas$ (star by star they differ by $41\uas$ in the median). We detect no shift of the mean between the two fits. An error common to both fits, or one that differs between binaries and clump stars, would not show. A mixture is possible. We found no test of the contrast in the validation of DR4~\cite{F26}.
+
+\textit{What would decide.} First, simulated binaries without any residual, sent through the full chain of processing and selection. If they return 12 to $14\uas$, the chain can generate such a contrast; that it did would still be open. Second, a distance scale without orbits and clump for bright giants all over the box. Oscillations can provide it, if dust is known to about 0.02~mag in $K$. Third, DR5: new orbits, more data, the same instrument.
+
+\textit{Until then} we know of no better choice than the published correction. Averages over bright giants of the box can be repeated with their corrected parallaxes shifted by $-13\uas$, only as a test of sensitivity.
+
+\textit{Data and code.} Gaia DR4 is public in the Gaia Archive; the red clump catalogue is a file of APOGEE DR17, the table of Ref.~\cite{SS24} is in VizieR, ESA's exclusion list is linked in Ref.~\cite{Known}. The supplement holds queries, reduced tables, both programs, one command that rebuilds the main measurements, Table~\ref{tab:main} and both figures from them, all expectations written before the tests, also those that failed, and a check of orbit sizes in the Kepler field.
+
+\textit{Acknowledgments.} This work has made use of data from the European Space Agency (ESA) mission \textit{Gaia} (\url{https://www.cosmos.esa.int/gaia}), processed by the \textit{Gaia} Data Processing and Analysis Consortium (DPAC, {\small\url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the \textit{Gaia} Multilateral Agreement. Funding for the Sloan Digital Sky Survey IV has been provided by the Alfred P. Sloan Foundation, the U.S. Department of Energy Office of Science, and the Participating Institutions. SDSS-IV acknowledges support and resources from the Center for High Performance Computing at the University of Utah. The SDSS website is www.sdss4.org. The APO-K2 catalogue~\cite{SS24} is used under CC BY 4.0.
+
+\textit{AI-use statement.} Large language models were used in finding, computing and checking the results and in drafting the text; the author directed the work and takes full responsibility for it.
+
+\bibliography{refs}
+\end{document}
