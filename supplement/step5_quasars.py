@@ -1,4 +1,5 @@
-"""Step 5: objects of the quasar list near the plane, in classes of the quasar probability from the BP/RP spectrum alone, which knows neither parallax nor motion"""
+"""Step 5: objects of the quasar list near the plane, in classes of the quasar probability from the BP/RP spectrum alone, which knows neither parallax nor motion.
+'rest' below means longitudes under 120 or from 240 degrees: the table does not hold 120 to 150 and 210 to 240 (queries.txt, query 5)"""
 from common import *
 import json
 Z=np.load('gaia/quasars_spectrum_probability.npz'); q=T({k:Z['X'][:,i] for i,k in enumerate(Z['names'])}); N={}

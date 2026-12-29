@@ -1,4 +1,5 @@
-"""Step 3: the red clump stars and the binaries of the same bright sky, region against the rest, before and after subtracting the function of the orbital residual"""
+"""Step 3: the red clump stars and the binaries of the same bright sky, region against the rest, before and after subtracting the function of the orbital residual.
+gaia/red_clump.npz comes from a join that took DR3 star numbers for DR4 numbers; the right join and its effect (0.8 +- 2.9 for 0.6 +- 2.9) are in queries.txt"""
 from common import *
 import json
 from scipy.spatial import cKDTree

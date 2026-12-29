@@ -1,0 +1,119 @@
+{
+ "first test of the strip: stars, in the strip, strip minus rest": [
+  1079,
+  239,
+  5.8,
+  7.9
+ ],
+ "the same without the stars on ESA's list: left out, strip minus rest": [
+  92,
+  6.3,
+  8.2
+ ],
+ "second class: stars, of these in the later wide class, in the strict class, in the strict class and the box": [
+  23592,
+  23473,
+  2,
+  0
+ ],
+ "strict class, box minus twins, error from single stars and their twins": [
+  13.3,
+  1.7
+ ],
+ "wide class, box minus twins, error from single stars and their twins": [
+  13.9,
+  1.0
+ ],
+ "first clump test, strip minus rest: stars, all": [
+  42721,
+  8.5,
+  1.2
+ ],
+ "the same, A_K below 0.15": [
+  4.5,
+  1.3
+ ],
+ "the same, A_K below 0.08": [
+  -1.7,
+  1.4
+ ],
+ "the same, more than 10 degrees from the plane": [
+  -1.7,
+  1.4
+ ],
+ "stars without a ruwe among them; without these": [
+  1479,
+  41242,
+  8.5,
+  1.2
+ ],
+ "the same, one common scale": [
+  -0.6,
+  0.5
+ ],
+ "function from one half: other half, box minus plane outside the strip, before and after": [
+  [
+   14.0471,
+   1.709
+  ],
+  [
+   -0.3868,
+   1.7086
+  ]
+ ],
+ "pairs: all, giant bright enough, after the written cut, after the second cut": [
+  22169,
+  12420,
+  11608,
+  11533
+ ],
+ "pairs used: in the box, outside the strip, in neither": [
+  652,
+  9100,
+  1781
+ ],
+ "pairs, first comparison: box, everything else": [
+  [
+   8.0,
+   4.2
+  ],
+  [
+   1.5,
+   0.8
+  ]
+ ],
+ "pairs, final fit: box minus outside the strip": [
+  5.3,
+  2.5
+ ],
+ "pairs, final fit, without error (errors: resampling_errors.py): only the written cut, neither cut, box minus everything else": [
+  5.3,
+  4.5,
+  5.6
+ ],
+ "quasars, l 135-225, |b|<20 (foretold 3 to 16)": [
+  5.5,
+  1.0,
+  106609
+ ],
+ "quasars, l 135-225, |b|>45 (foretold below 4)": [
+  0.4,
+  0.5,
+  306161
+ ],
+ "quasars, l 270-90, |b| 10-20 (foretold below 4)": [
+  0.2,
+  0.6,
+  154997
+ ],
+ "quasars, l 150-210, |b|<10": [
+  14.5,
+  2.7,
+  15787
+ ],
+ "quasars, l below 120 or from 240, |b|<10": [
+  0.4,
+  1.1,
+  39725
+ ]
+}

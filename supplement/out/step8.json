@@ -1,0 +1,58 @@
+{
+ "strict class, all cuts: stars": 26688,
+ "strict class, all cuts: corrected, box minus twins": {
+  "n": 1157,
+  "of": 1163,
+  "controls": 2770,
+  "region": 14.4,
+  "far": 1.1,
+  "diff": 13.3,
+  "err": 1.8,
+  "full": [
+   13.263,
+   1.786
+  ]
+ },
+ "strict class, only the cuts printed in version 1: stars": 35530,
+ "strict class, only the cuts printed in version 1: corrected, box minus twins": {
+  "n": 1618,
+  "of": 1625,
+  "controls": 3793,
+  "region": 13.3,
+  "far": 1.7,
+  "diff": 11.5,
+  "err": 1.5,
+  "full": [
+   11.541,
+   1.525
+  ]
+ },
+ "wide class, all cuts: stars": 51509,
+ "wide class, all cuts: corrected, box minus twins": {
+  "n": 2227,
+  "of": 2235,
+  "controls": 5319,
+  "region": 17.0,
+  "far": 3.1,
+  "diff": 13.9,
+  "err": 1.3,
+  "full": [
+   13.863,
+   1.288
+  ]
+ },
+ "wide class, only the cuts printed in version 1: stars": 66876,
+ "wide class, only the cuts printed in version 1: corrected, box minus twins": {
+  "n": 3043,
+  "of": 3051,
+  "controls": 7148,
+  "region": 16.8,
+  "far": 3.5,
+  "diff": 13.3,
+  "err": 1.3,
+  "full": [
+   13.255,
+   1.275
+  ]
+ }
+}

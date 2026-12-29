@@ -1,0 +1,494 @@
+{
+ "pairs, all": [
+  5.26,
+  2.574,
+  2.594
+ ],
+ "pairs, companion G 13-16": [
+  8.16,
+  2.876,
+  2.889
+ ],
+ "pairs, companion G 16-17": [
+  -5.7,
+  8.779,
+  8.719
+ ],
+ "pairs, only the written cut": [
+  5.29,
+  2.609,
+  2.627
+ ],
+ "pairs, neither cut": [
+  4.5,
+  2.787,
+  2.782
+ ],
+ "pairs, box minus everything else": [
+  5.61,
+  2.585,
+  2.556
+ ],
+ "dark: corrected": [
+  13.263,
+  1.808,
+  1.853,
+  1.8
+ ],
+ "dark: listed": [
+  2.079,
+  1.812,
+  1.844,
+  1.8
+ ],
+ "wide: corrected": [
+  13.863,
+  1.392,
+  1.399,
+  1.3
+ ],
+ "wide: listed": [
+  2.364,
+  1.373,
+  1.377,
+  1.2
+ ],
+ "wide, G 8-13: corrected": [
+  13.76,
+  1.408,
+  1.427,
+  1.5
+ ],
+ "wide, G 8-13: listed": [
+  2.228,
+  1.385,
+  1.403,
+  1.4
+ ],
+ "dark, f from velocity alone: corrected": [
+  11.507,
+  1.778,
+  1.811,
+  1.6
+ ],
+ "dark, f from velocity alone: listed": [
+  0.544,
+  1.742,
+  1.769,
+  1.5
+ ],
+ "second class within the box: corrected": [
+  14.729,
+  1.982,
+  2.024,
+  2.0
+ ],
+ "second class within the box: listed": [
+  3.114,
+  1.761,
+  1.785,
+  1.7
+ ],
+ "wide without periods near one year and half a year": [
+  13.821,
+  1.375,
+  1.377,
+  1.4
+ ],
+ "dark: parallax 0-0.6": [
+  12.419,
+  2.479,
+  2.506,
+  2.4
+ ],
+ "dark: parallax 0.6-1": [
+  18.399,
+  2.928,
+  2.873,
+  2.9
+ ],
+ "dark: parallax 1-9": [
+  0.616,
+  4.963,
+  4.88,
+  5.3
+ ],
+ "wide: parallax 0-0.6": [
+  11.921,
+  1.77,
+  1.789,
+  1.6
+ ],
+ "wide: parallax 0.6-1": [
+  16.785,
+  2.54,
+  2.512,
+  2.4
+ ],
+ "wide: parallax 1-9": [
+  12.044,
+  3.274,
+  3.284,
+  3.5
+ ],
+ "second velocities, wide, all": [
+  13.807,
+  2.635,
+  2.655,
+  2.8
+ ],
+ "second velocities, wide, without the exclusion list": [
+  10.86,
+  3.719,
+  3.689,
+  4.0
+ ],
+ "dark class, the box moved by 5 degrees to larger longitude": [
+  13.729,
+  1.838,
+  1.817,
+  1.9
+ ],
+ "dark class, the box moved by 5 degrees to smaller longitude": [
+  13.375,
+  1.8,
+  1.813,
+  1.9
+ ],
+ "clump twins, corrected, all": [
+  0.6,
+  2.934,
+  2.88,
+  2.9
+ ],
+ "clump twins, listed, all": [
+  -7.698,
+  3.289,
+  3.209,
+  3.2
+ ],
+ "clump twins, after the function, all": [
+  -13.247,
+  3.141,
+  3.072,
+  3.1
+ ],
+ "clump twins, corrected, A_K<0.15": [
+  3.278,
+  2.493,
+  2.466,
+  2.4
+ ],
+ "clump twins, listed, A_K<0.15": [
+  -4.9,
+  2.77,
+  2.767,
+  2.7
+ ],
+ "clump twins, after the function, A_K<0.15": [
+  -10.609,
+  2.533,
+  2.522,
+  2.4
+ ],
+ "clump twins, corrected, p>0.6 mas": [
+  1.216,
+  5.802,
+  5.593,
+  5.9
+ ],
+ "clump twins, corrected, p<0.6 mas": [
+  2.049,
+  2.813,
+  2.884,
+  2.7
+ ],
+ "clump twins, corrected, 8<=G<11.5": [
+  14.611,
+  10.62,
+  10.537,
+  11.0
+ ],
+ "clump twins, corrected, G 11.5-13": [
+  0.267,
+  3.068,
+  3.039,
+  3.1
+ ],
+ "common sky, binaries, listed": [
+  5.731,
+  2.706,
+  2.692,
+  3.0
+ ],
+ "common sky, clump, listed": [
+  -7.774,
+  3.287,
+  3.206,
+  3.2
+ ],
+ "common sky, binaries, corrected": [
+  17.369,
+  2.842,
+  2.851,
+  3.0
+ ],
+ "common sky, clump, corrected": [
+  0.616,
+  2.928,
+  2.876,
+  2.9
+ ],
+ "common sky, binaries, after the function": [
+  2.163,
+  2.824,
+  2.83,
+  3.0
+ ],
+ "common sky, clump, after the function": [
+  -13.356,
+  3.135,
+  3.069,
+  3.1
+ ],
+ "binaries, corrected, north": [
+  15.969,
+  1.593,
+  1.608,
+  1.3
+ ],
+ "clump, corrected, north": [
+  2.647,
+  3.257,
+  3.281,
+  3.5
+ ],
+ "binaries, corrected, south": [
+  10.696,
+  2.174,
+  2.124,
+  2.2
+ ],
+ "clump, corrected, south": [
+  0.48,
+  3.499,
+  3.444,
+  3.5
+ ],
+ "binaries, corrected, l 150-180": [
+  14.685,
+  1.762,
+  1.804,
+  1.8
+ ],
+ "clump, corrected, l 150-180": [
+  1.83,
+  3.681,
+  3.61,
+  3.4
+ ],
+ "binaries, corrected, l 180-210": [
+  12.867,
+  1.98,
+  1.966,
+  1.8
+ ],
+ "clump, corrected, l 180-210": [
+  0.392,
+  3.689,
+  3.681,
+  3.7
+ ],
+ "binaries, corrected, field 13: l 172-189, b -22 to -10": [
+  4.81,
+  3.609,
+  3.569,
+  3.3
+ ],
+ "clump, corrected, field 13: l 172-189, b -22 to -10": [
+  -2.679,
+  6.427,
+  6.488,
+  6.3
+ ],
+ "binaries, corrected, |b| 0-5": [
+  11.633,
+  2.643,
+  2.678,
+  2.6
+ ],
+ "clump, corrected, |b| 0-5": [
+  9.314,
+  6.028,
+  6.0,
+  6.0
+ ],
+ "binaries, corrected, |b| 5-10": [
+  16.434,
+  1.572,
+  1.561,
+  1.4
+ ],
+ "clump, corrected, |b| 5-10": [
+  2.294,
+  4.815,
+  4.862,
+  4.9
+ ],
+ "binaries, corrected, |b| 10-15": [
+  13.384,
+  1.944,
+  1.941,
+  1.9
+ ],
+ "clump, corrected, |b| 10-15": [
+  -3.832,
+  2.957,
+  2.937,
+  3.2
+ ],
+ "binaries, corrected, |b| 5-15": [
+  14.936,
+  1.387,
+  1.393,
+  1.4
+ ],
+ "clump, corrected, |b| 5-15": [
+  -1.228,
+  2.789,
+  2.846,
+  2.7
+ ],
+ "binaries, corrected, l 150-180, |b|<10": [
+  14.589,
+  2.229,
+  2.265,
+  2.3
+ ],
+ "clump, corrected, l 150-180, |b|<10": [
+  14.684,
+  5.876,
+  5.745,
+  6.2
+ ],
+ "clump, corrected, part of the field 13 rectangle inside the box": [
+  -9.312,
+  5.485,
+  5.446,
+  5.5
+ ],
+ "binaries, corrected, rest of the box": [
+  13.295,
+  1.656,
+  1.638,
+  1.7
+ ],
+ "clump, corrected, rest of the box": [
+  -1.483,
+  2.837,
+  2.747,
+  2.7
+ ],
+ "seismic, box minus twins, main": [
+  2.954,
+  1.449,
+  1.434,
+  1.5
+ ],
+ "seismic, listed parallaxes, box minus twins": [
+  -3.564,
+  1.886,
+  1.866,
+  2.0
+ ],
+ "binaries on the same field (l 172-189, b -22 to -10) minus twins": [
+  4.199,
+  3.209,
+  3.274,
+  3.2
+ ],
+ "binaries, part of that rectangle inside the box": [
+  4.133,
+  3.814,
+  3.803,
+  4.0
+ ],
+ "seismic, box minus twins, G<13": [
+  2.589,
+  4.047,
+  4.122,
+  4.4
+ ],
+ "seismic, box minus twins, mass and alpha matched too": [
+  -2.754,
+  1.974,
+  1.969,
+  2.0
+ ],
+ "seismic, box minus twins, first ascent": [
+  5.521,
+  1.498,
+  1.5,
+  1.4
+ ],
+ "seismic, box minus twins, clump": [
+  0.248,
+  2.386,
+  2.414,
+  2.4
+ ],
+ "field 4 (l 171, b -26) minus twins": [
+  -0.363,
+  1.903,
+  1.913,
+  1.9
+ ],
+ "field 8 against the others": [
+  -10.165,
+  3.652,
+  3.638,
+  3.6
+ ],
+ "seismic, box minus twins, evolutionary state not matched": [
+  2.596,
+  1.453,
+  1.449,
+  1.5
+ ],
+ "seismic, box minus twins, no dust correction": [
+  15.731,
+  2.383,
+  2.336,
+  2.2
+ ],
+ "seismic, box minus twins, dust as measured, 20 per cent steeper": [
+  0.488,
+  1.599,
+  1.579,
+  1.7
+ ],
+ "strict class, all cuts: corrected, box minus twins": [
+  13.263,
+  1.808,
+  1.853,
+  1.8
+ ],
+ "strict class, only the cuts printed in version 1: corrected, box minus twins": [
+  11.541,
+  1.595,
+  1.604,
+  1.5
+ ],
+ "wide class, all cuts: corrected, box minus twins": [
+  13.863,
+  1.392,
+  1.399,
+  1.3
+ ],
+ "wide class, only the cuts printed in version 1: corrected, box minus twins": [
+  13.255,
+  1.261,
+  1.249,
+  1.3
+ ]
+}

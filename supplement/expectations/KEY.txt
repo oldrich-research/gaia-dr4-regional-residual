@@ -1,0 +1,29 @@
+KEY TO THE NOTES IN THIS FOLDER
+These are our own working notes, unchanged, with failed expectations and with errors. ORIGINALS.sha256 holds their check sums (sha256sum -c ORIGINALS.sha256). The times in them are those of our computer; no outside party has stamped them. What came of each rule: README.md, "Decisions and when they were taken".
+
+File                              written (UTC, 27 December 2026)   what
+seal-1-first-search.md            00:54:29   first search: all-sky mean of the other random half. Its rules on pairs that turn (R4) have nothing to do with parallaxes
+seal-4-first-search.md            01:29:19   first prediction for the strip, 1079 stars: missed
+seal-5-prediction.md              01:31:11   second prediction for the strip, second class: met
+seal-6-red-clump.md               01:34:22   first test with red clump stars: met by its rule, not counted
+seal-7-quasars.md                 01:42:40   quasars near the plane: met, later not used as support
+seal-8-wide-pairs.md              01:47:09   giants and their faint companions: between the two readings
+expectations-reanalysis-1.md      02:08:25   first recalculation with an own program (EXPECT-1)
+expectations-reanalysis-2.md      02:33:04   more matched properties (EXPECT-2)
+expectations-version-1.md         02:43:55   items 1 to 7; item 8 at 03:02:28 (its heading says 03:06)
+expectations-version-2.md         04:10:53   item 9; item 10 at 04:13:19
+outcome-version-1.md, outcome-version-2.md   what came out, as noted at the time
+Notes 2 and 3 of the first search concern glaciers and the direction of orbits, not parallaxes; they are not here. The clock study of which CLOCKS.md uses a catalogue had its own notes (E8, E8B, E9, E10); they are not here either. The rule of E8 is told in CLOCKS.md and in the table; the others say nothing about a region of the sky.
+
+Words. "Version 1" and "version 2" are working drafts, not the published versions. "Region" is the box. "Dark class" is the strict class. "LOOK" and "SEALED" are the two random halves of the binaries. "Correction minus geometry" and "overshoot" are the residual of the paper. "Eq. 3" is the smooth function fitted to the binaries. "Units/broken/SKY" is the folder of the first search. "The lead" and "the referee" are two roles in our own checks; their programs are described in the paper as a second program or an earlier calculation.
+
+Corrections to the notes
+- outcome-version-1.md, item 3: the best rotated map has 0.34, the true one 0.35; "equal" means that. That rotation uses 72 of the 84 cells. The slope 0.27 lies below the range that was written down.
+- outcome-version-1.md, item 4: the failure on quasars is that of the peak; harmonics of degree 4 met both limits for quasars, but fitted all quasars worse.
+- outcome-version-1.md, item 7: the drop by a factor of three is also seen in control fields. It does not show a cut made upstream.
+- outcome-version-1.md, item 8: 9.8 +- 4.4 is a difference between box and far plane. The paper prints the two means. "Region minus rest" was computed against longitudes below 120 or from 240 degrees only.
+- outcome-version-1.md, item 9: 7.9 +- 0.7 is not the test that was foretold. It uses later cuts, a mass function from the velocity alone and another estimator; its 24495 stars include 1198 of the stars in which the pattern was found and only 21475 of the 23592 of the prediction. The programs here do not rebuild it. The prediction is part 1 of step2_binaries.py: 7.6 +- 0.8.
+- outcome-version-1.md, last lines: "up to 4 per cent stars" holds only for one model of the hidden stars. "Not foreseen: the wide pairs" is true of that draft only; seal 8 had foreseen two readings.
+- seal-4-first-search.md: 6.9 +- 1.0 is a difference of rounded values; direct fits in the two ranges give 6.77 +- 0.95.
+- expectations-version-2.md, item 10: 367 is a count before the join by name; 372 entries lie in the box, 14 without a parallax, 314 pass all cuts.
+- independent_check/contrast.txt: "held" is the class with the mass function from the velocity alone, "held disjoint" the same without the later strict class. Neither is the class of the prediction.

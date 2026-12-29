@@ -17,6 +17,8 @@ single_star_parallax.npz           single-star parallaxes of the same giants    
 pairs.npz                          parallaxes of wide pairs                                               -
 slow_stars.npz                     stars that hardly move, towards longitude 180                          -
 quasars_spectrum_probability.npz   objects of the quasar list near the plane                              -
+first_test.npz                     orbits with speeds from the second analysis, first test of the strip    -
+first_quasars.npz                  sums over cells of the sky for objects of the quasar list              -
 exclusion_list.npy                 source numbers from ESA's list of doubtful orbits (known issues)       -
 red_clump.npz                      red clump stars                                                        distances, dust, metals, temperatures: APOGEE red clump catalogue, SDSS DR17 (public domain; Bovy et al. 2014, ApJ 790, 127)
 seismic.npz                        giants measured by their oscillations                                  radii, temperatures, metals, magnitudes: APO-K2 catalogue, Schonhut-Stasik et al. 2024, AJ 167, 50 (CC BY 4.0; columns selected and joined to Gaia by the author, 2026-12)

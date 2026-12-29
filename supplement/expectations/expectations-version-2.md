@@ -1,7 +1,5 @@
-RELEASE COPY. Redacted: the name of a working folder and the names of two roles in the working group, replaced by words in square brackets. Nothing else was changed. Check sum of the original: ORIGINALS.sha256.
-
 # Expectations for version 2, written before the numbers existed
-Known: the [reviewer]'s result for the bright red clump (0.0 +- 3.0 before Eq. 3, -14.0 +- 3.2 after; binaries matched to them +16.1 +- 2.7 and +2.2 +- 2.7), and my own version-1 amplitudes (-17 to +6). I have read his description, not run or copied his code.
+Known: the referee's result for the bright red clump (0.0 +- 3.0 before Eq. 3, -14.0 +- 3.2 after; binaries matched to them +16.1 +- 2.7 and +2.2 +- 2.7), and my own version-1 amplitudes (-17 to +6). I have read his description, not run or copied his code.
 9. Red clump rebuild, own design (four near twins among far red clump stars, Tukey weights, tiles of 10 x 5 deg; second route: one weighted regression over the whole sky; third: binaries re-weighted to the sky, magnitude, colour and distance of the red clump targets). Expected: clump region minus far -3 to +5 in the first route, spread between the routes up to 8; binaries re-weighted +12 to +20. I call his result confirmed if the first and third route differ by more than 8 and by more than 2.5 sigma; failed if the clump gives above +8.
 Sun Dec 27 04:10:53 UTC 2026
 

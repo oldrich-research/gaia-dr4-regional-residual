@@ -34,5 +34,10 @@ for name,R,eR,AK in(('main',q.R,q.eR,q.AK),('no dust correction',q.R,q.eR,0*q.AK
             m=g&far&(q.camp==k)
             if m.sum()<80: continue
             a,_,_=contrast(q,F,m,g&far&(q.camp!=k),4,2.8,q.y); C[k]=(a['full'][0],a['full'][1],a['n'])
+        # version 2: the smaller fields that the limit of 80 stars leaves out, and the match without the evolutionary state, which the rule did not name
+        n_=[int((g&far&(q.camp==k)).sum()) for k in sorted(set(q.camp[g&far].astype(int)))]; out('eligible stars per field outside l 120-240',dict(zip(map(str,sorted(set(q.camp[g&far].astype(int)))),n_)))
+        m=g&far&(q.camp==8); a_,_,_=contrast(q,F,m,g&far&(q.camp!=8),4,2.8,q.y); out('field 8 against the others',a_); v=[x[0] for x in C.values()]+[a_['full'][0]]; sd=float(np.std(v,ddof=1)); to=(N['seismic, box minus twins, main']['full'][1]**2+sd**2)**.5; M_=N['seismic, box minus twins, main']['full'][0]; fu=N['function averaged over these stars, main']
+        out('scatter of the fields with field 8, total error, distance from the point and from 11 and from 0 in total errors',[round(float(x),2) for x in(sd,to,(fu-M_)/to,(11-M_)/to,M_/to)])
+        a_,_,_=contrast(q,F[:,:5],g&box,g&far,4,2.8,q.y); out('seismic, box minus twins, evolutionary state not matched',a_); out('catalogue entries in the box, without a parallax, used',[int(box.sum()),int((box&~np.isfinite(q.p)).sum()),int((g&box).sum())])
         out('single fields against the others',{str(k):v for k,v in C.items()}); v=np.array([[a,b] for a,b,_ in C.values()]); out('scatter of the fields: seen, expected from star noise',[round(float(np.std(v[:,0],ddof=1)),1),round(float(np.sqrt((v[:,1]**2).mean())),1)])
 json.dump(N,open('out/step4.json','w'),indent=1,default=float)

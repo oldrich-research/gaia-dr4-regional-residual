@@ -12,6 +12,11 @@ seismic, box minus twins, first ascent {'n': 155, 'of': 155, 'controls': 443, 'r
 seismic, box minus twins, clump {'n': 159, 'of': 159, 'controls': 311, 'region': 7.7, 'far': 7.4, 'diff': 0.2, 'err': 2.4, 'full': [0.248, 2.437]}
 field 4 (l 171, b -26) minus twins {'n': 916, 'of': 917, 'controls': 1603, 'region': 0.4, 'far': 0.8, 'diff': -0.4, 'err': 1.9, 'full': [-0.363, 1.913]}
 function there 5.0
+eligible stars per field outside l 120-240 {'1': 216, '2': 398, '3': 561, '6': 401, '7': 434, '8': 52, '10': 201, '11': 234, '12': 486, '14': 154, '15': 1, '17': 371}
+field 8 against the others {'n': 52, 'of': 52, 'controls': 205, 'region': -4.1, 'far': 6.1, 'diff': -10.2, 'err': 3.6, 'full': [-10.165, 3.599]}
+scatter of the fields with field 8, total error, distance from the point and from 11 and from 0 in total errors [4.58, 4.82, 2.4, 1.67, 0.61]
+seismic, box minus twins, evolutionary state not matched {'n': 314, 'of': 314, 'controls': 757, 'region': 9.2, 'far': 6.6, 'diff': 2.6, 'err': 1.5, 'full': [2.596, 1.482]}
+catalogue entries in the box, without a parallax, used [372, 14, 314]
 single fields against the others {'1': (-1.004, 2.191, 215), '2': (-3.433, 2.213, 396), '3': (-0.417, 1.578, 558), '6': (-0.167, 1.382, 400), '7': (2.557, 2.408, 433), '10': (0.583, 2.277, 199), '11': (0.936, 4.095, 232), '12': (4.01, 1.86, 480), '14': (-8.63, 2.758, 153), '17': (3.147, 1.31, 364)}
 scatter of the fields: seen, expected from star noise [3.7, 2.3]
 seismic, box minus twins, no dust correction {'n': 312, 'of': 312, 'controls': 743, 'region': 24.1, 'far': 8.3, 'diff': 15.7, 'err': 2.2, 'full': [15.731, 2.225]}

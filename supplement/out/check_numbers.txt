@@ -3,7 +3,7 @@ ok  all sky again: so the $+2.9\uas$ of the abstract
 ok  strict class: below 0.03 solar masses ($26\,688$ stars)
 ok  strict class, abstract: For $26\,688$ of them
 ok  wide class: has $51\,509$ stars
-ok  first class: pattern in $25\,734$ giants
+ok  first class: joined the halves ($25\,734$ giants
 ok  prediction, abstract: $23\,592$ stars gave $7.6\pm0.8$.
 ok  prediction, text: The $23\,592$ stars gave $7.6\pm0.8\uas$.
 ok  strip without the box: strip still shows $6.1\pm0.9$
@@ -11,6 +11,7 @@ ok  box, abstract: elsewhere is $+13.3\pm1.8\uas$ after the published correction
 ok  box, text: contrasts of the box: $13.3\pm1.8\uas$ for the strict class (1157 stars with close twins), $13.9\pm1.3$ for the wide class
 ok  listed, text: differ by only $2.1\pm1.8\uas$
 ok  published correction: differs between them by $-11.1$
+ok  cuts of version 1 alone: has $35\,530$ stars and a contrast in the box of $11.5\pm1.5\uas$ instead of $13.3\pm1.8$
 ok  T strict: strict class & 1157 & $2.1\pm1.8$ & $\mathbf{13.3\pm1.8}$
 ok  T wide: wide class & 2227 & $2.4\pm1.2$ & $13.9\pm1.3$
 ok  T second class: second class of Sec.~\ref{sec:order} & 1022 & $3.1\pm1.7$ & $14.7\pm2.0$
@@ -63,10 +64,36 @@ ok  number of tiles: two
 ok  binaries of the rectangle: have a contrast of only $4.2\pm3.2$
 ok  pairs: by $5.3\pm2.5\uas$: $8.2\pm2.8$ for companions of $G=13$ to 16, $-5.7\pm9.0$ for $G=16$ to 17
 ok  separations: only 1.5 to 4 arcseconds apart
-ok  doubtful objects: of $37.5\pm6.5\uas$, against $-3.1\pm3.1$ in the rest
+ok  doubtful objects: of $37.5\pm6.5\uas$, against $-3.1\pm3.1$ in the plane at $l<120^\circ$ or $l\ge240^\circ$
 ok  sample above 0.5: shows $11.9\pm4.1$ within $10^\circ$ of the plane and $3.6\pm1.8$ at
 ok  hidden stars: Our fits find 40 to 400 hidden stars among 5030 objects
 ok  companion limit: a companion of 0.4 solar masses beside a giant of 1.2, and of 0.58 beside a giant of 2
 ok  companion limit holds: 0.4 beside 1.2 and 0.58 beside 2 below 0.03, 0.59 beside 2 above
 ok  clump stars with near binaries: For $1373$ of these $1379$ stars
 ok  box moved: give much the same, 13.4 and $13.7\uas$
+ok  first test, abstract: with 1079 other stars missed the limits we had set for it ($5.8\pm7.9\uas$
+ok  first test, text: The 1079 stars gave $5.8\pm7.9\uas$.
+ok  first test, unflagged: hold 92 flagged ones; without these the first test gives $6.3\pm8.2$
+ok  second class in the later classes: Of its $23\,592$ stars $23\,473$ are also in the wide class; two are in the strict class, neither in the box.
+ok  two, none in the box: two, neither
+ok  first errors: gave $13.3\pm1.7$ for the strict class and $13.9\pm1.0$ for the wide class
+ok  first clump test, abstract: an excess of $8.5\pm1.2$ in the wider strip
+ok  first clump test, text: With $42\,721$ stars of the APOGEE catalogue~\cite{Bovy14} it gave $8.5\pm1.2\uas$ and met its rule
+ok  first clump test, little dust and one scale: gives $4.5\pm1.3$ for stars with $A_K<0.15$, $-1.7\pm1.4$ for those with $A_K<0.08$, and $-0.6\pm0.5$ with one scale
+ok  first clump test, stars without a fit quality: had let in 1479 stars without the measure
+ok  the same result without them: 8.5 +- 1.2
+ok  clump, binaries by multiplicity: counted as often as clump stars chose them, 17.2.
+ok  scale-only fit beyond 8: farther than 8 from the matched result
+ok  function from one half: from $14.0\pm1.7$ to $-0.4\pm1.7\uas$; but
+ok  field 8: number 8 with 52 stars, the fields scatter by 4.6, the point 14.5 is only 2.4 standard deviations away
+ok  rule with field 8: undecided on both readings
+ok  fields and the limit of 80: field 8 is the next smaller one
+ok  no match in evolutionary state: without that the contrast is 2.6.
+ok  pairs, first comparison: gave $8.0\pm4.2$ in the box and $1.5\pm0.8$ everywhere else
+ok  pairs, cuts: has taken out 887 of $12\,420$ pairs, 75 of them by a cap
+ok  pairs, without the limit: the excess is $4.5\pm2.8$.
+ok  pairs, the same value in step 9: 4.5
+ok  errors with 5000 draws: fell from 6.2 to 5.9 or 5.7, that for the wide class rose from 1.3 to 1.4.
+ok  largest difference between a resampled error and its printed value, all matched rows, both seeds: about 0.5
+ok  second velocities, all: the contrast of the wide class is $13.8\pm2.8\uas$
+ok  quasars, first test: found $5.5\pm1.0$; in the box within $10^\circ$ of the plane it was $14.5\pm2.7$
